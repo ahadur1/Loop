@@ -1,0 +1,15 @@
+#include <stdio.h>
+#include <stdlib.h>
+double Addition (int A,double B,float D);
+int main()
+{
+      double A,B,D,r;
+      printf("Enter First Number: ");
+            scanf("%d",&A);
+           printf("Enter second Number: ");
+      scanf("%lf",&B);
+      printf("Enter Third Number: ");
+      scanf("%f",&D);
+      printf("Addition =%lf",r);
+}
+double Addition  (int A,double B,float D);
